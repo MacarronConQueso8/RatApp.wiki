@@ -1,5 +1,9 @@
 Bienvenida rata de alcantarilla al chat de RatApp.
+
+
 Si quieres apoyarnos no dudes en decirlo y puedes unirte a nuestro discord  (•◡•) /
+
+
 Aquí solo queremos buena onda y aquellos que incumplan esta norma ᕙ( ︡'︡益'︠)ง serán lanzados a los gatos mujaja 
 
 
